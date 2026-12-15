@@ -1,0 +1,21 @@
+/* Mise en forme simple du tableau et des boutons (CSS : notions de présentation vues dans les chapitres précédents ; pas de slide CSS spécifique dans le chapitre 8). */
+body { margin: 0; padding: 24px; font-family: Arial, sans-serif; color: #222; }
+h1 { text-align: center; }
+#form_container, #edit_container { max-width: 900px; margin: 20px auto; padding: 12px; background: #f2f2f2; }
+label { margin-right: 10px; }
+input { padding: 6px; margin: 4px; }
+button { padding: 8px 12px; border: 0; color: white; cursor: pointer; font-weight: bold; margin: 4px; }
+#btn_add { background: #159447; }
+.btn-refresh { background: #007bbd; }
+.btn-console { background: #bf8f00; }
+.btn-del { background: #d62828; }
+.btn-edit { background: #444; }
+table { width: 90%; max-width: 900px; margin: 24px auto 0; border-collapse: collapse; }
+th { background: #007bbd; color: white; padding: 9px; }
+td { padding: 8px; border: 1px solid #ccc; }
+.col_number { text-align: center; width: 70px; }
+.col_text { text-align: left; }
+.summary { width: 90%; max-width: 900px; margin: auto; padding: 12px; background: #eee; display: flex; justify-content: space-between; }
+#container_btn { width: 90%; max-width: 900px; margin: 18px auto; text-align: right; }
+.col_chkbox { text-align: center; width: 50px; }
+.col_edit { text-align: center; width: 70px; }
